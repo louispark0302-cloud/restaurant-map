@@ -1,0 +1,7 @@
+my-mood-food/
+├── api/
+│   └── generate.js      # Gemini API 호출 Serverless Function
+├── public/
+│   └── index.html       # 프론트엔드 UI 및 위치/요청 로직
+├── package.json
+└── vercel.json
